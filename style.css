@@ -233,15 +233,6 @@ body {
 
 }
 
-.ttesis-block {
-  display:flex;
-  flex-direction: row;
-  width: 99%;
-  text-align: center;
-  margin-top: 32px;  
-  background-color: blueviolet;
-}
-
 .thesis-header {
   display:flexbox;
   flex-direction: row;
@@ -261,14 +252,12 @@ body {
   display:flex;
   flex-direction: column;
   width: 59%;
-  background-color: yellow;
 }
 
 .thesis-right {
   display:flex;
   flex-direction: column;
   width:39%;
-  background-color: brown;
 }
 
 .t-video {
@@ -276,8 +265,6 @@ body {
   flex-direction: column;
   padding: 0px 0px;
   margin: 0px 024px;
-
-
 }
 
 .vid-text {
@@ -292,7 +279,27 @@ body {
   padding: 8px 0px;
 }
 
+.tbox {
+  display:flex;
+  flex-direction: row;
+}
 
+.tbox img {
+  padding:16px 16px;
+  width: 35%;
+  top:0;
+}
+
+.t-text {
+  display:flex;
+  flex-direction: column;
+  width: 65%;
+  margin-top: 32px;
+}
+
+.t-text h3 {
+  padding-top: 16px;
+}
 
 footer {
   font-size: smaller;

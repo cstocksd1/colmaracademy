@@ -1,50 +1,300 @@
+* {
+  margin: 0;
+}
 
+body {
+  margin: 0px;
+  top: 0px;
+  padding: 0px;
+}
 
 .header--menu {
-  /* display:inline-block; */
   padding:16px 24px;
   font-size: 32px;
 }
 
 .first, .last {
     display:inline-block;
-    /* background-color: lightgray; */ 
-   /* height:1000px; */
     width:100%;
     padding:32px 30px;
 }
 
 .menu--1, .menu--2, .menu--signin {
-     /* display:inline;
-    position:relative;
-   background-color: lightgray; */ 
-    /* height:1000px;*/ 
     width:100%;
     padding:32px 30px;
-    /* text-align: right;  */
 }
 
 
 .banner {
   background-color: gray;
-  width: 100%;
-  /* height: 1000px; */
+  width: 95%;
   padding: 32px 24px;
   display:flex;
-
 }
 
+.banner-textbox {
+  display:flexbox;
+  flex-direction: column;
+  width:33%;
+  margin-top: 175px;
+}
+
+
+.banner_pic {
+  display:flexbox;
+  width:59%;
+  height:600px;;
+  padding-right: 24px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("./images/banner.jpg");
+}  
+
+
 .banner--text {
-   font-size: 42px;
-   font-weight: bolder;
-   position: relative;
-   padding: 0 24px;
+  font-size: 48px;
+  font-weight: bolder;
+  position:relative;
+  display: flexbox;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  margin: 0px 24px; 
+  width: 90%;
  
 }
     
-  .banner--subtext {
-   font-size: 22px;
-   position: relative;
-   padding: 0 24px;
+.banner--subtext {
+  font-size: 36px;   
+  display:flexbox;
+  flex-direction: column;
+  margin-left: 24px;
+  margin-top: 30px;
      
+}
+
+.btn {
+  display:flexbox;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  color:white;
+  height:40px;
+  background-color:black;
+  font-size: 24px;
+  font-weight: normal;
+  opacity: .8;
+  margin-left: 24px;
+  margin-top: 30px;
+  width: 90%;
+}
+
+.btn a {
+  text-decoration: none;
+  color:white;
+  opacity: .8;
+  text-align: center;
+  vertical-align: middle;
+}
+
+
+
+.second-section {
+  display:flex;
+  flex-direction: row;
+  width: 99%;
+  height: 890px;
+  margin-top: 32px;
+}
+
+.left-col {
+  display:flexbox;
+  flex-direction: column;
+  width: 60%;
+}
+
+.man-reading {
+  background-image: url("./images/information-main.jpg");
+  display: flex;
+  height: 600px;
+  width: 99%;
+  background-size: cover;
+  margin-left: 24px;
+  background-repeat: no-repeat;
+}
+
+.man-text h2 {
+  font-size: x-large;
+}
+
+.man-text {
+  font-size: large;
+  margin: 32px 24px;
+  width: 59%;
+  width: 90%;
+}
+
+.right-col {
+  display:flex;
+  flex-direction: column;
+  width: 40%;
+  height: 100%;
+  margin-left: 24px;
+  margin-top: 0;
+}
+
+.topbox, .middlebox, .bottombox {
+  display:flex;
+  flex-direction: row;  
+  flex-grow: 1;
+  padding-bottom: 20px;
+  padding-right: 20px;
+
+
+}
+
+.box-pic {
+  width: 35%;
+  display:flex;
+  align-items: flex-start;
+}
+
+.box-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* display: block;*/
+}
+
+.box-text {
+  width: 63;
+  margin-top: 50px;
+  margin-left: 24px;
+
+}
+
+.box-text h3 {
+  font-size:x-large;
+
+}
+
+.box-text readmore {
+  padding-top: 15px;
+  text-decoration: none;  
+  color:blue;
+}
+
+.classheader {
+  display: flexbox;
+  background-color: whitesmoke;
+  text-align: center;
+  margin: 0px;
+  padding: 32px 0px;
+}
+
+.learning {
+  display:flexbox;
+  background-color:whitesmoke;
+
+}
+
+.row1 {
+  display: flex;
+  flex-direction: row;
+  padding-bottom: 32px;
+  
+}
+
+.sub1 {
+  display:flex;
+  flex-direction: column;
+  width: 30%;
+  flex-grow: 1;
+  padding: 0 16px;
+  
+
+}
+
+.sub1-text {
+  display:flex;
+  flex-direction: column;
+  margin-left: 18px;
+}
+
+.sub1-text h2 {
+  padding: 0px;
+  margin: 16px 08px;
+}
+
+.sub1-text h4 {
+  padding: 0px;
+  margin-bottom: 8px;
+
+}
+
+.ttesis-block {
+  display:flex;
+  flex-direction: row;
+  width: 99%;
+  text-align: center;
+  margin-top: 32px;  
+  background-color: blueviolet;
+}
+
+.thesis-header {
+  display:flexbox;
+  flex-direction: row;
+  justify-content: center;
+  padding: 32px 0%;
+  width: 99%;
+  text-align: center;
+}
+
+.thesis-container {
+  display:flex;
+  flex-direction: row;
+}
+
+
+.thesis-left {
+  display:flex;
+  flex-direction: column;
+  width: 59%;
+  background-color: yellow;
+}
+
+.thesis-right {
+  display:flex;
+  flex-direction: column;
+  width:39%;
+  background-color: brown;
+}
+
+.t-video {
+  display:flex;
+  flex-direction: column;
+  padding: 0px 0px;
+  margin: 0px 024px;
+
+
+}
+
+.vid-text {
+  display:flex;
+  flex-direction: column;
+  text-align: left;
+  margin: 8px 8px;
+  margin-bottom: 32px;
+}
+
+.vid-text h2 {
+  padding: 8px 0px;
+}
+
+
+
+footer {
+  font-size: smaller;
+  padding-left:24px;
 }
